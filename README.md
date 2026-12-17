@@ -1,7 +1,7 @@
 # RizqLink – Innovation Pitch Landing Page
 
 **Assignment 1 – Innovation & Entrepreneurship**
-**Author:** Muzamil, BS Artificial Intelligence, UMT Lahore
+**Team:** Muzamil, Faizan Nasir, Zamzam Sohail (UMT Lahore)
 
 ## Problem
 Lahore's weddings and restaurants throw away tons of untouched cooked food every night while nearby families go hungry. Calling NGOs is slow and untracked.
@@ -25,5 +25,5 @@ HTML, CSS, vanilla JavaScript. No backend, no libraries. Responsive for phone an
 Open `index.html` in a browser.
 
 ## Links
-- Live: _add GitHub Pages link_
-- Demo video: _add link_
+- Live: https://muzil-universe.github.io/Rizqlink/
+- Demo video: https://drive.google.com/file/d/1LGB17KAtp6qfzdYVxAfFRUeHCnU1hncZ/view?usp=drivesdk
