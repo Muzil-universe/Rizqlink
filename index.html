@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RizqLink – No plate wasted in Lahore</title>
+<style>
+:root{--bg:#fffaf3;--card:#fff;--ink:#2b1d10;--mute:#6b5640;--o:#e8710a;--o2:#b45309;--line:#f0dcc3;--warn:#c0392b}
+@media(prefers-color-scheme:dark){:root{--bg:#1a120a;--card:#271a0e;--ink:#fbeedd;--mute:#c9b296;--o:#ff9a3c;--o2:#c2610a;--line:#4a3320;--warn:#ff7b6b}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+section{max-width:1000px;margin:auto;padding:56px 20px}
+h2{font-size:1.8rem;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.hero{background:linear-gradient(135deg,#b45309,#e8710a);color:#fff;text-align:center;max-width:none;padding:90px 20px}
+.hero h1{font-size:clamp(2.2rem,7vw,3.8rem);margin:0}
+.hero p{font-size:1.2rem;max-width:620px;margin:14px auto 28px}
+.btn{display:inline-block;background:#fff;color:#b45309;padding:14px 30px;border-radius:30px;font-weight:700;text-decoration:none}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;color:var(--o)}
+.big{font-size:2.2rem;font-weight:800;color:var(--o)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tab{padding:10px 18px;border-radius:24px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:.95rem}
+.tab[aria-selected=true]{background:var(--o2);color:#fff;border-color:var(--o2)}
+.panel{display:none}.panel.on{display:block}
+.pick{border:2px solid var(--o)}
+.badge{background:var(--o);color:#fff;border-radius:10px;padding:2px 10px;font-size:.8rem}
+form{display:grid;gap:14px;max-width:520px}
+label{font-weight:600;font-size:.95rem}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem}
+.err{color:var(--warn);font-size:.85rem;min-height:1.1em;display:block}
+.ok{background:var(--o2);color:#fff;padding:16px;border-radius:12px;display:none}
+.go{background:var(--o2);color:#fff;border:0;padding:14px;border-radius:12px;font-size:1rem;font-weight:700;cursor:pointer}
+svg{width:100%;height:auto}
+footer{text-align:center;color:var(--mute);padding:30px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>🍛 RizqLink</h1>
+  <p>Turn tonight's leftover wedding food into tomorrow's meals, in under 3 hours.</p>
+  <a class="btn" href="#waitlist">Join the Waitlist</a>
+</header>
+
+<section id="why">
+  <h2>The questions that started it</h2>
+  <p class="sub">Lahore hosts thousands of weddings every season. Tons of cooked, untouched food is thrown away while families nearby go hungry.</p>
+  <div class="grid">
+    <div class="card"><h3>How?</h3><p>How can fresh surplus food reach hungry families before it spoils, usually within 3 hours?</p></div>
+    <div class="card"><h3>Why?</h3><p>Why do halls throw food away when they want to give it? Calling NGOs is slow, and nobody tracks pickups.</p></div>
+    <div class="card"><h3>What?</h3><p>What if a hall could tap one button, and the nearest verified volunteer arrived with proper food-safe boxes?</p></div>
+  </div>
+</section>
+
+<section id="3i">
+  <h2>Idea · Implementation · Impact</h2>
+  <p class="sub">Our 3-I model.</p>
+  <div class="grid">
+    <div class="card"><h3>💡 Idea</h3><p>A simple app and WhatsApp bot linking wedding halls and restaurants with verified volunteers and NGOs for same-night food pickup.</p></div>
+    <div class="card"><h3>🛠️ Implementation</h3><p>Pilot with 20 halls in Johar Town and Model Town. Partner with 5 local NGOs, give halls food-safe boxes, and match each pickup to the nearest volunteer.</p></div>
+    <div class="card"><h3>📈 Impact</h3><div class="big">5,000</div><p>Target: 5,000 meals rescued per month within 6 months of launch.</p></div>
+  </div>
+</section>
+
+<section id="types">
+  <h2>Which type of innovation is this?</h2>
+  <p class="sub">Pick a tab. Our idea sits under <b>Architectural</b>.</p>
+  <div class="tabs" role="tablist" id="tabs">
+    <button class="tab" role="tab" data-t="inc" aria-selected="false">Incremental</button>
+    <button class="tab" role="tab" data-t="rad" aria-selected="false">Radical</button>
+    <button class="tab" role="tab" data-t="dis" aria-selected="false">Disruptive</button>
+    <button class="tab" role="tab" data-t="arc" aria-selected="true">Architectural ⭐</button>
+  </div>
+  <div class="card panel" id="inc"><h3>Incremental</h3><p>A small upgrade to something that exists, like a better NGO phone list. We go further than that.</p></div>
+  <div class="card panel" id="rad"><h3>Radical</h3><p>Needs brand-new technology. We use existing phones, maps and WhatsApp, so it is not radical.</p></div>
+  <div class="card panel" id="dis"><h3>Disruptive</h3><p>Would replace an existing market. We are not replacing NGOs, we are working with them.</p></div>
+  <div class="card panel on pick" id="arc"><h3>Architectural <span class="badge">Our idea</span></h3><p><b>Why:</b> Halls, NGOs, volunteers and food boxes already exist in Lahore, but they are not connected. We invent no new technology. We re-arrange known parts into a new system, which is exactly what architectural innovation means.</p></div>
+</section>
+
+<section id="founder">
+  <h2>Founder profile</h2>
+  <div class="card">
+    <h3>Muzamil – Entrepreneur</h3>
+    <p>I act as an <b>entrepreneur</b>. I am a BS AI student and Flutter developer in Lahore, and I am starting a new venture from nothing and taking the risk myself. An intrapreneur innovates inside a company and a manager runs existing operations. I build the app, win the first halls and own the results.</p>
+  </div>
+</section>
+
+<section id="money">
+  <h2>How we earn money</h2>
+  <p class="sub">NGOs and volunteers use RizqLink free. Others pay.</p>
+  <svg viewBox="0 0 640 300" role="img" aria-label="Revenue diagram">
+    <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#e8710a"/></marker></defs>
+    <g font-family="system-ui" font-size="14" text-anchor="middle">
+      <rect x="240" y="115" width="160" height="70" rx="14" fill="#b45309"/><text x="320" y="156" fill="#fff" font-weight="700">RizqLink</text>
+      <rect x="20" y="20" width="190" height="60" rx="12" fill="none" stroke="#e8710a" stroke-width="2"/><text x="115" y="48" fill="currentColor">Halls &amp; Restaurants</text><text x="115" y="67" fill="#e8710a">Rs. 5,000 / month</text>
+      <rect x="430" y="20" width="190" height="60" rx="12" fill="none" stroke="#e8710a" stroke-width="2"/><text x="525" y="48" fill="currentColor">Companies (CSR)</text><text x="525" y="67" fill="#e8710a">Sponsor meals</text>
+      <rect x="225" y="220" width="190" height="60" rx="12" fill="none" stroke="#e8710a" stroke-width="2"/><text x="320" y="248" fill="currentColor">Food-box sales</text><text x="320" y="267" fill="#e8710a">Rs. 150 / box</text>
+    </g>
+    <g stroke="#e8710a" stroke-width="2" fill="none" marker-end="url(#a)">
+      <path d="M200 80 L255 118"/><path d="M440 80 L385 118"/><path d="M320 218 L320 188"/>
+    </g>
+  </svg>
+</section>
+
+<section id="waitlist">
+  <h2>Join the waitlist</h2>
+  <p class="sub">Be first to bring RizqLink to your hall, NGO or neighbourhood.</p>
+  <form id="f" novalidate>
+    <div><label for="n">Full name</label><input id="n" autocomplete="name"><span class="err" id="en"></span></div>
+    <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"><span class="err" id="ee"></span></div>
+    <div><label for="p">Phone (03XX-XXXXXXX)</label><input id="p" type="tel" placeholder="0300-1234567"><span class="err" id="ep"></span></div>
+    <div><label for="r">I am a…</label><select id="r"><option value="">Select</option><option>Wedding hall / restaurant</option><option>NGO</option><option>Volunteer</option><option>Investor / sponsor</option></select><span class="err" id="er"></span></div>
+    <button class="go" type="submit">Join Waitlist</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</section>
+
+<footer>© 2026 RizqLink · Built by Muzamil · UMT Lahore</footer>
+
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.t));
+}));
+const $=id=>document.getElementById(id);
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v={n:$('n').value.trim(),e:$('e').value.trim(),p:$('p').value.trim(),r:$('r').value};
+  const m={
+    n:/^[A-Za-z\s.'-]{3,}$/.test(v.n)?'':'Enter your full name (letters only, min 3).',
+    e:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.e)?'':'Enter a valid email address.',
+    p:/^03\d{2}-?\d{7}$/.test(v.p)?'':'Use a Pakistani number like 0300-1234567.',
+    r:v.r?'':'Please choose one option.'
+  };
+  ['n','e','p','r'].forEach(k=>$('e'+k).textContent=m[k]);
+  if(Object.values(m).some(Boolean))return;
+  try{
+    const list=JSON.parse(localStorage.getItem('waitlist')||'[]');
+    if(list.some(x=>x.e===v.e)){$('ee').textContent='This email is already on the list.';return;}
+    list.push(v);localStorage.setItem('waitlist',JSON.stringify(list));
+  }catch(_){}
+  $('ok').style.display='block';
+  $('ok').textContent='🎉 Thanks '+v.n.split(' ')[0]+'! You are on the RizqLink waitlist.';
+  $('f').reset();
+});
+</script>
+</body>
+</html>
